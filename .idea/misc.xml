@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="Black">
+<<<<<<< HEAD
     <option name="sdkName" value="Python 3.12 (PythonHouse_kg) (2)" />
+=======
+    <option name="sdkName" value="Python 3.12 (PythonFastapi_housekg)" />
+>>>>>>> ba90c17ee8d4568187429226e1977dbd13f9bd2d
   </component>
 </project>
